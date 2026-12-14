@@ -436,6 +436,15 @@
   table.fx-table tr.final td { background: var(--gold-soft) !important; }
   .fx-byes { font-size: 13px; color: var(--muted); margin: 6px 2px 0; }
   .fx-none { color: var(--muted); font-size: 14px; }
+  .cr-note { display: block; font-style: italic; font-size: 12.5px; color: var(--muted); white-space: normal; margin-top: 1px; }
+  .rt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-top: 10px; }
+  .rt-tbl { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+  .rt-tbl h5 { margin: 0 0 6px; font-size: 13px; color: #00529B; text-transform: uppercase; letter-spacing: .05em; }
+  .rt-tbl ul { list-style: none; margin: 0; padding: 0; }
+  .rt-tbl li { display: flex; justify-content: space-between; gap: 8px; padding: 4px 0; border-top: 1px dashed var(--line); font-size: 13.5px; }
+  .rt-tbl li:first-child { border-top: 0; }
+  .rt-tbl li span { color: var(--muted); font-size: 12.5px; text-align: right; }
+  .rt-tbl li.hit { background: var(--gold-soft); margin: 0 -6px; padding: 4px 6px; border-radius: 6px; }
   @media (max-width: 640px) {
     table.fx-table thead { display: none; }
     table.fx-table, table.fx-table tbody { display: block; }
@@ -1325,6 +1334,29 @@
             <div class="medals"><div class="medal gold"><span>Gold</span><strong>10</strong> points</div><div class="medal silver"><span>Silver</span><strong>8</strong> points</div><div class="medal bronze"><span>Bronze</span><strong>5</strong> points</div></div>
           </div>
         </details>
+        <details class="acc" id="cards-fixtures">
+          <summary>Table Distribution</summary>
+          <div class="acc-body">
+            <p class="fx-byes" style="margin:0 2px 8px">Round 1 · 78 players across 13 tables of 6.</p>
+            <div class="fx-find"><input type="search" id="rtFind" placeholder="Find your name or association…" aria-label="Find your name or association"></div>
+            <div class="rt-grid" id="rtGrid">
+              <div class="rt-tbl"><h5>Table 1</h5><ul><li><b>Sunitha Koreth</b><span>Define</span></li><li><b>Reshma</b><span>Ivy Creek</span></li><li><b>Sanith</b><span>Poetry</span></li><li><b>Jaseel</b><span>Earth Song</span></li><li><b>Ajay</b><span>Heritage</span></li><li><b>Diya Jacob</b><span>Greenature</span></li></ul></div>
+              <div class="rt-tbl"><h5>Table 2</h5><ul><li><b>Anoop George</b><span>Heritage</span></li><li><b>Somasekharan Nair</b><span>Tall Terrace</span></li><li><b>George James</b><span>Serenia</span></li><li><b>Johny Paul</b><span>Arcadia</span></li><li><b>Capt. Roy</b><span>Poetry</span></li><li><b>Renny</b><span>Ivy Creek</span></li></ul></div>
+              <div class="rt-tbl"><h5>Table 3</h5><ul><li><b>Anand Kumar</b><span>Ecoden</span></li><li><b>Manoj Pachuveettil</b><span>Ecotat</span></li><li><b>Leena Subash</b><span>Arcadia</span></li><li><b>Aardra Menon</b><span>Tall Terrace</span></li><li><b>Matthew Abraham T</b><span>Cloudwalk</span></li><li><b>Rajesh</b><span>Ivy Creek</span></li></ul></div>
+              <div class="rt-tbl"><h5>Table 4</h5><ul><li><b>Iype C Philip</b><span>Signature</span></li><li><b>Shiju</b><span>Poetry</span></li><li><b>Sumina Satish</b><span>Matteethra Heights</span></li><li><b>Roy Peter</b><span>Arcadia</span></li><li><b>Jackson</b><span>Palmdale</span></li><li><b>Dr Noby</b><span>Greenature</span></li></ul></div>
+              <div class="rt-tbl"><h5>Table 5</h5><ul><li><b>Shaji Abraham</b><span>Matteethra Heights</span></li><li><b>Dinesh</b><span>Greenature</span></li><li><b>Rojo Jose</b><span>Earth Song</span></li><li><b>Colonel Rajan</b><span>Arcadia</span></li><li><b>Raji Philipose</b><span>Touchstone</span></li><li><b>Varuni</b><span>Poetry</span></li></ul></div>
+              <div class="rt-tbl"><h5>Table 6</h5><ul><li><b>Swapna</b><span>Ivy Creek</span></li><li><b>Satish George</b><span>Matteethra Heights</span></li><li><b>Abdul Azeez</b><span>Ecoden</span></li><li><b>Vimal Reghunath</b><span>Define</span></li><li><b>Binisha Balan</b><span>Greenature</span></li><li><b>Bindhu Joseph Alexander</b><span>Tall Terrace</span></li></ul></div>
+              <div class="rt-tbl"><h5>Table 7</h5><ul><li><b>Daniel Easo</b><span>Arcadia</span></li><li><b>Gemroy Alfes</b><span>Define</span></li><li><b>Xavier Moolayil</b><span>Signature</span></li><li><b>Manoj Nair</b><span>Serenia</span></li><li><b>Mathew</b><span>Ecoden</span></li><li><b>Binu Marangoli</b><span>Earth Song</span></li></ul></div>
+              <div class="rt-tbl"><h5>Table 8</h5><ul><li><b>Prince Abraham</b><span>Cloudwalk</span></li><li><b>Midhun</b><span>Serenia</span></li><li><b>Mathew Varghese</b><span>Touchstone</span></li><li><b>Simi</b><span>Poetry</span></li><li><b>Solgy</b><span>Palmdale</span></li><li><b>Manu Abraham</b><span>Ecoden</span></li></ul></div>
+              <div class="rt-tbl"><h5>Table 9</h5><ul><li><b>Nicky Augustine</b><span>Octave</span></li><li><b>Harimohan</b><span>Arcadia</span></li><li><b>Roy Philip</b><span>Signature</span></li><li><b>George</b><span>Poetry</span></li><li><b>Jayasankar</b><span>Earth Song</span></li><li><b>Johnny</b><span>Heritage</span></li></ul></div>
+              <div class="rt-tbl"><h5>Table 10</h5><ul><li><b>Joseph P K</b><span>Earth Song</span></li><li><b>John Thomas</b><span>Palmdale</span></li><li><b>Susan Johnny George</b><span>Matteethra Heights</span></li><li><b>Vishnu A S</b><span>Tall Terrace</span></li><li><b>C. Rajmohan</b><span>Define</span></li><li><b>Nikhil</b><span>Serenia</span></li></ul></div>
+              <div class="rt-tbl"><h5>Table 11</h5><ul><li><b>P. J. Thomas</b><span>Touchstone</span></li><li><b>Mahesh Nair</b><span>Tall Terrace</span></li><li><b>Ramesh Nair</b><span>Palmdale</span></li><li><b>Mathews</b><span>Ivy Creek</span></li><li><b>Sharath</b><span>Greenature</span></li><li><b>James</b><span>Serenia</span></li></ul></div>
+              <div class="rt-tbl"><h5>Table 12</h5><ul><li><b>Viswanathan K</b><span>Ecotat</span></li><li><b>Sudeep Babu</b><span>Heritage</span></li><li><b>Sony C R</b><span>Ecoden</span></li><li><b>Jishnu A S</b><span>Tall Terrace</span></li><li><b>Sadasivan Nair</b><span>Ivy Creek</span></li><li><b>Ratheesh Raju</b><span>Signature</span></li></ul></div>
+              <div class="rt-tbl"><h5>Table 13</h5><ul><li><b>Raghunathan Nair</b><span>Serenia</span></li><li><b>Johnny George</b><span>Matteethra Heights</span></li><li><b>Sanjay Thomas</b><span>Earth Song</span></li><li><b>Biju</b><span>Greenature</span></li><li><b>Joly Sebastian</b><span>Ecoden</span></li><li><b>Sunitha Elizabeth Koreth</b><span>Define</span></li></ul></div>
+            </div>
+            <p class="fx-none" id="rtNone" hidden>No match found.</p>
+          </div>
+        </details>
       </div>
     </details>
     <details class="acc" id="info-waterpolo">
@@ -1343,6 +1375,19 @@
             <p>The referee's decision is final. There is no appeal.</p>
             <h4>Association Points</h4>
             <div class="medals"><div class="medal gold"><span>Gold</span><strong>20</strong> points</div><div class="medal silver"><span>Silver</span><strong>15</strong> points</div><div class="medal bronze"><span>Bronze</span><strong>10</strong> points</div></div>
+          </div>
+        </details>
+        <details class="acc" id="waterpolo-fixtures">
+          <summary>Fixtures</summary>
+          <div class="acc-body"><div class="bk-wrap" data-bracket="waterpolo"></div>
+            <p class="fx-byes">Pick a category above to see its draw. Teams with a bye go straight into the semi-finals. Frivy United is a hybrid team of Fragranz &amp; Ivy Creek; Signature Green is a hybrid team of Signature &amp; Greenature.</p>
+            <p class="fx-byes">There are no losers' finals. Third place is decided on semi-final goal difference; if there is no clear goal difference, it is decided by a toss of a coin.</p>
+          </div>
+        </details>
+        <details class="acc" id="waterpolo-schedule">
+          <summary>Match Schedule</summary>
+          <div class="acc-body"><div class="fx-wrap" data-fxsched="waterpolo"></div>
+            <p class="fx-byes">Order of play at the Noel Arcadia pool, from 4:30 pm. Schedule subject to change by the organisers.</p>
           </div>
         </details>
       </div>
@@ -1374,7 +1419,7 @@
           <summary>Rules &amp; Guidelines</summary>
           <div class="acc-body rules">
             <h4>Rules</h4>
-            <ul><li>Only one team per association.</li><li>Each group must have at least 3 members, with no upper limit – boys, girls, elders or all together. Age no bar.</li><li><strong>Duration: 10 minutes</strong> in total, including entry, stage setting, singing and clearing the stage. Exceeding the time limit means a deduction of 3 points from the overall score.</li><li>Songs can be in any language. Classical and semi-classical compositions, Hindustani music, and film or non-film tunes are accepted.</li><li>Up to three instruments are allowed (optional), brought by the participants. No instruments will be provided by the organisers.</li><li>Karaoke can be used and must be handed to the organisers well in advance.</li><li>Profanity or inappropriate lyrics will lead to disqualification.</li><li>A minimum of 5 associations must take part, otherwise the event will be cancelled.</li></ul>
+            <ul><li>Only one team per association.</li><li>Each group must have at least 3 members, with no upper limit – boys, girls, elders or all together. Age no bar.</li><li><strong>Duration: 12 minutes</strong> in total, including entry, stage setting, singing and clearing the stage. Exceeding the time limit means a deduction of 3 points from the overall score.</li><li>Songs can be in any language. Classical and semi-classical compositions, Hindustani music, and film or non-film tunes are accepted.</li><li>Up to three instruments are allowed (optional), brought by the participants. No instruments will be provided by the organisers.</li><li>Karaoke can be used and must be handed to the organisers well in advance.</li><li>Profanity or inappropriate lyrics will lead to disqualification.</li><li>The list of participants must reach the organisers by <strong>10 December 2026</strong>.</li><li>A minimum of 5 associations must take part, otherwise the event will be cancelled.</li></ul>
             <h4>Judging</h4>
             <p>Teams are judged on music composition, swar, tal, pronunciation and mode of presentation. The judges' decision will be final. Other criteria:</p>
             <ul><li><strong>Vocal skills:</strong> pitch, breath control, dynamics, phrasing, enunciation and tone.</li><li><strong>Presentation skills:</strong> eye contact, body and facial expression, attire and microphone technique.</li><li><strong>Audience response:</strong> based on the judges' observation.</li><li><strong>Overall impression:</strong> at the judges' discretion.</li></ul>
@@ -1393,22 +1438,20 @@
             <h4>Teams</h4>
             <ul><li>Each association can register a maximum of 1 team, with 2 to 4 members.</li><li>Enjoy every moment and take part in good spirits!</li></ul>
             <h4>General Rules</h4>
-            <ul><li>There are only two types of rounds: <strong>Direct</strong> and <strong>Passing</strong>.</li><li><strong>Direct round:</strong> the question is not passed on and there are no bonus points. A direct round scores 10 points.</li><li><strong>Passing round:</strong> if a team cannot answer, the question passes to the other teams, and the team that answers gets 5 bonus points.</li><li>Only Malayalam and Hindi film songs from <strong>1960 to 2024</strong> will be accepted.</li><li>The anchor/judge's decision is final. The anchor may choose the rounds and amend the rules as needed.</li><li>Not all of the round types below will be used on the day – the anchor will choose a few.</li></ul>
+            <ul><li>There are only two types of rounds: <strong>Direct</strong> and <strong>Passing</strong>.</li><li><strong>Direct round:</strong> the question is not passed on and there are no bonus points.</li><li><strong>Passing round:</strong> if a team cannot answer, the question passes to the other teams, and the team that answers gets <strong>10 bonus points</strong>.</li><li>Only <strong>Malayalam and Hindi film songs</strong> from <strong>1960 to 2026</strong> will be accepted.</li><li>The anchor/judge's decision is final. The anchor may choose the rounds and amend the rules as needed.</li><li>Nine types of rounds are listed below so teams can prepare. The anchor will choose only a few of them on the day.</li></ul>
             <h4>Types of Rounds</h4>
             <div class="rounds">
-              <div><b>Regular Antakshari</b><span class="tag">Direct · 10 pts</span><p>The anchor sings a song; the team must sing a song starting with the first letter of the last word of that song.</p></div>
-              <div><b>Anupallavi / Pallavi</b><span class="tag">Passing · 10 + 5 bonus</span><p>The anchor sings the second stanza (Anupallavi/Antara); the team sings the first stanza (Pallavi/Mukhda).</p></div>
-              <div><b>Visual</b><span class="tag">Passing · 10 + 5 bonus</span><p>A muted video clip of a film song is shown; the team identifies the song and sings it.</p></div>
-              <div><b>Audio</b><span class="tag">Passing · 10 + 5 bonus</span><p>The opening background music of a film song is played; the team identifies the song and sings it.</p></div>
-              <div><b>Humming</b><span class="tag">Passing · 10 + 5 bonus</span><p>The anchor hums a song; the team identifies it and sings the Pallavi.</p></div>
-              <div><b>Word</b><span class="tag">Direct · 5 pts per song · 30 sec</span><p>The anchor gives a word; the team sings as many songs as possible with that word in the Pallavi.</p></div>
-              <div><b>Twister</b><span class="tag">Direct · 10 pts each song</span><p>The anchor sings the lyrics of one song to the tune of another; the team identifies both songs.</p></div>
-              <div><b>Matchmaking</b><span class="tag">Passing · 10 pts per song · 30 sec</span><p>The anchor sings a hit song from a film; the team sings other songs from the same film.</p></div>
-              <div><b>Translation</b><span class="tag">Direct · 10 pts</span><p>The anchor reads a word-for-word translation of a song; the team identifies it and sings it.</p></div>
-              <div><b>Rapid Fire</b><span class="tag">Direct · 5 pts per song · 30 sec</span><p>The anchor gives a letter; the team sings as many songs as possible starting with it.</p></div>
-              <div><b>Situation</b><span class="tag">Direct · 10 pts</span><p>The anchor gives a situation or mood (e.g. a romantic song, a college-day song); the team sings a matching song.</p></div>
-              <div><b>Dumb Charades</b><span class="tag">Passing · 10 + 5 bonus</span><p>A team member picks a song and mimes it without sound or lip movement; the team identifies it and sings it within a minute.</p></div>
+              <div><b>Regular Antakshari</b><span class="tag">Direct · 20 pts</span><p>The anchor sings a song; the team must sing a song starting with the first letter of the last word of that song.</p></div>
+              <div><b>Anupallavi / Pallavi</b><span class="tag">Passing · 20 + 10 bonus</span><p>The anchor sings the second stanza (Anupallavi/Antara); the team sings the first stanza (Pallavi/Mukhda).</p></div>
+              <div><b>Visual</b><span class="tag">Passing · 20 + 10 bonus</span><p>A muted video of a popular film song is shown; the team identifies the song and sings it.</p></div>
+              <div><b>Audio</b><span class="tag">Passing · 20 + 10 bonus</span><p>One of three formats: <strong>BG</strong> – the opening background music of a popular film song is played and the team identifies and sings it; <strong>Humming</strong> – a recorded humming of a song is played and the team sings its Pallavi; <strong>Swara</strong> – recorded swara sections of a song are played and the team sings its Pallavi.</p></div>
+              <div><b>Word</b><span class="tag">Direct · 5 pts per song · 60 sec</span><p>The anchor gives a word; the team sings as many songs as possible with that word in the Pallavi.</p></div>
+              <div><b>Translation</b><span class="tag">Passing · 20 pts per song + 10 bonus · 30 sec</span><p>The anchor reads a word-for-word English translation of a popular film song; the team identifies it and sings it.</p></div>
+              <div><b>Rapid Fire</b><span class="tag">Direct · 5 pts per song · 60 sec</span><p>The anchor gives a letter; the team sings as many songs as possible starting with it.</p></div>
+              <div><b>Situation</b><span class="tag">Direct · 20 pts</span><p>The anchor gives a situation or mood (e.g. a romantic song, a college-day song); the team sings a matching song.</p></div>
+              <div><b>Dumb Charades</b><span class="tag">Passing · 20 + 10 bonus</span><p>A team member picks a song from the lot and mimes it without sound or lip movement; the team identifies it and sings it within a minute.</p></div>
             </div>
+            <p>The anchor, Ms Elizaba (Puppy) Kurien, and her team wish all participating teams good luck. May the best team win!</p>
             <h4>Association Points</h4>
             <div class="medals"><div class="medal gold"><span>Gold</span><strong>20</strong> points</div><div class="medal silver"><span>Silver</span><strong>15</strong> points</div><div class="medal bronze"><span>Bronze</span><strong>10</strong> points</div></div>
           </div>
@@ -1658,7 +1701,16 @@ const RESULTS = [
   { date: "2026-11-14", event: "Basketball Free Throw", cat: "Girls · 8 to 12 Years", onCard: true, podium: [["Anna Mathew", "Noel Greenature"], ["Evelyn", "Noel Greenature"], ["Hannah Ezza", "Noel Poetry"]] },
   { date: "2026-11-14", event: "Basketball Free Throw", cat: "Boys · 8 to 12 Years", onCard: true, podium: [["Eyan Mithun", "Noel Serenia"], ["Niranjan Anoop", "Noel Ecoden"], ["Ehan Junaid", "Noel Serenia"]] },
   { date: "2026-11-14", event: "Goal (Free Kick)", cat: "Girls · 8 to 12 Years", onCard: true, podium: [["Ayana Sandeep", "Noel Greenature"], ["Evelyn", "Noel Greenature"], ["Anna Mathew", "Noel Greenature"]] },
-  { date: "2026-11-14", event: "Goal (Free Kick)", cat: "Boys · 8 to 12 Years", onCard: true, podium: [["Mikail Backer", "Noel Greenature"], ["Sree Vaishnav", "Noel Signature"], ["Steve Jojo", "Noel Greenature"]] }
+  { date: "2026-11-14", event: "Goal (Free Kick)", cat: "Boys · 8 to 12 Years", onCard: true, podium: [["Mikail Backer", "Noel Greenature"], ["Sree Vaishnav", "Noel Signature"], ["Steve Jojo", "Noel Greenature"]] },
+  { date: "2026-12-05", event: "Cards", cat: "Rummy – Open", onCard: true, podium: [["Sony C R", "Noel Ecoden"], ["Mathew Varghese", "Noel Touchstone"], ["Rajesh", "Noel Ivy Creek"]] },
+  /* Quiz & Waterpolo, 6 Dec */
+  { date: "2026-12-06", event: "Quiz", cat: "Open", onCard: true, podium: [["Noel Heritage", ""], ["Noel Octave", ""], ["Noel Arcadia", "", 2], ["Noel Tall Terrace", "", 2]] },
+  { date: "2026-12-06", event: "Waterpolo", cat: "Men – 30 & Below", onCard: true, podium: [["Noel Arcadia", ""], ["Noel Ecoden", ""], ["Noel Serenia", ""]] },
+  { date: "2026-12-06", event: "Waterpolo", cat: "Men – Above 30 to 50", onCard: true, podium: [["Noel Tall Terrace", ""], ["Noel Arcadia", ""], ["Noel Signature & Noel Greenature", "Hybrid team"]] },
+  { date: "2026-12-06", event: "Waterpolo", cat: "Men – Above 50", onCard: true, podium: [["Noel Earth Song", "", 0], ["Noel Arcadia", "", 0], ["Noel Fragranz & Noel Ivy Creek", "Hybrid team", 2]] },
+  { date: "2026-12-06", event: "Waterpolo", cat: "Women – Open Category", onCard: true, podium: [["Noel Signature & Noel Greenature", "Hybrid team"], ["Noel Fragranz & Noel Ivy Creek", "Hybrid team"], ["Noel Ecoden", ""]] },
+  /* Nature Photography, 29 Nov. podium: [name, association, medal (3 = Special Jury Mention), photo title] */
+  { date: "2026-11-29", event: "Nature Photography", cat: "Open", onCard: true, podium: [["Chandramohan T.", "Noel Earth Song", null, "“Story of Life Thriving on Old Wood.”"], ["Shawn Bijou", "Noel Tall Terrace", null, "“The Little Explorer.”"], ["Ajay Emmanuel", "Noel Heritage", null, "“Sun kissed sunbird.”"], ["Sivaprasad P. S.", "Noel Ecoden", 3, "Special Jury Mention · “Between ripples and reflections, the world finds its poetry.”"]] },
 ];
 /* Entries without a podium (older results) get one from their gold/silver/bronze text */
 RESULTS.forEach(r => { if (!r.podium) r.podium = [r.gold, r.silver, r.bronze].filter(Boolean).map(x => [x, ""]); });
@@ -1733,43 +1785,44 @@ const EVENTS = [
     reg: { url: "https://docs.google.com/forms/d/e/1FAIpQLSchiE5hAntW-nmdDoS_4magSVJzTNHmHvooQcYDyelmMIAaaw/viewform?usp=sharing&ouid=116573784664578770255", closes: "2026-11-17T23:59", who: "Association coordinators" },
     info: [["Fixtures", "badminton-fixtures"], ["Match Schedule", "badminton-schedule"], ["Rules & Guidelines", "badminton-rules"]] },
 
-  { date: "2026-11-28", name: "Solo Music", reel: "https://www.instagram.com/reel/Dgb441cAXnI/?gwpx=MW9jZG82YWFrZzZmOA==",
+  { date: "2026-11-28", name: "Solo Music", reel: "https://www.instagram.com/reel/Dgb441cAXnI/?hvrq=YmtpaTJmanJncTh4",
     categories: [C("Below 12 – Boys & Girls together", 0, 11), C("12 to 18 – Boys, Girls", 12, 18), C("19 to 59 – Men, Women", 19, 59), C("60 & Above – Men, Women", 60, MAX)],
     tags: [T.kids, T.boys, T.girls, T.juniors, T.men, T.women, T.adults, T.seniors],
     participants: "3 entries in Below 12 · 2 entries in each of 12–18 (B) · 12–18 (G) · 19–59 (M) · 19–59 (W) · 60+ (M) · 60+ (W)", venue: "Noel Serenia, Thrikkakara", host: "Serenia", coord: "Radhika", phone: "81XXX X6700", pk: "gwhwkrhysy",
     reg: { url: "https://forms.gle/tWi72vGn1M6TdMYW9", closes: "2026-11-23T21:00", who: "3 entries in Below 12, 2 in other categories" },
     info: [["Rules & Guidelines", "solomusic-rules"]] },
 
-  { date: "2026-11-29", name: "Nature Photography", insta: "https://www.instagram.com/noelfestnaturephotography?hvrq=M2luZThmdjBwNnkx&utm_source=qr", instaLabel: "Nature Photography on Instagram", live: ["07:00", "08:30"], categories: [OPEN()], tags: [T.open],
+  { date: "2026-11-29", name: "Nature Photography", reel: "https://www.instagram.com/reel/DgeBz-aSM5e/?bqrl=MWx4NmE1N2s3ZjIwYw==", photos: "https://www.instagram.com/p/DgZaHlykvcE/?evlk=a2huaXIwcGJmdTJ5", live: ["07:00", "08:30"], categories: [OPEN()], tags: [T.open],
     participants: "6 participants from each association", venue: "Noel Palmdale, Kakkanad", host: "Palmdale", coord: "Roy John", phone: "76XXX X6777", pk: "sohwfpayjt",
     time: "7:00 AM – 8:30 AM", report: "6:45 AM",
     reg: { url: "https://forms.gle/yFFvWNkmHSwUgSkD9", closes: "2026-11-26T23:59", who: "Up to 6 participants per association" },
     info: [["Rules & Guidelines", "photography-rules"]] },
 
-  { date: "2026-12-05", name: "Cards", categories: [OPEN()], tags: [T.open],
+  { date: "2026-12-05", name: "Cards", reel: "https://www.instagram.com/reel/DgrUtAVy6uX/?lqvp=amh4MTZqcXQ2cmFn", categories: [OPEN()], tags: [T.open],
     participants: "6 participants from each association", venue: "Noel Poetry, Kakkanad", host: "Poetry", coord: "Shiju", phone: "99XXX X0101", pk: "hwzyaydizu",
     reg: { url: "https://forms.gle/efppzzN3aKhnQqP29", closes: "2026-12-01T21:00", who: "Association captains" },
     note: "Rummy tournament. When registering, list your players in skill order (highest to lowest) so top players are kept apart in Round 1.",
-    info: [["Rules & Guidelines", "cards-rules"]] },
+    info: [["Rules & Guidelines", "cards-rules"], ["Table Distribution", "cards-fixtures"]] },
 
-  { date: "2026-12-06", name: "Quiz", live: ["13:30","18:00"], categories: [OPEN()], tags: [T.open],
+  { date: "2026-12-06", name: "Quiz", reel: "https://www.instagram.com/reel/DgtvijUiZmQ/?lqvp=bjA3bzB1aTF6MW1r", live: ["13:30","18:00"], categories: [OPEN()], tags: [T.open],
     participants: "Up to 2 teams per association (2–3 members each)", venue: "Noel Arcadia, Vazhakkala", host: "Arcadia", time: "1:30 PM onwards", report: "1:00 PM", coord: "Joe Joseph", phone: "95XXX X5479", pk: "fodqltlphu",
     note: "Noel MindSparQ – teams compete for the LECTERN ever-rolling trophy. Best team name wins a special prize.",
     reg: { url: "https://forms.gle/xCKHXNnu2NMwLHJu8", closes: "2026-12-02T23:59", who: "Up to 2 teams per association" },
     info: [["Rules & Guidelines", "quiz-rules"]] },
-  { date: "2026-12-06", name: "Waterpolo", live: ["16:00", "20:00"],
+  { date: "2026-12-06", name: "Waterpolo", live: ["16:30", "21:30"],
     categories: [C("Men – 30 & Below", 0, 30, "M"), C("Men – Above 30 to 50", 31, 50, "M"), C("Men – Above 50", 51, MAX, "M"), OPEN("Women – Open Category", "F")],
     tags: [T.men, T.women, T.open, T.adults],
     participants: "One team for each category", venue: "Noel Arcadia, Vazhakkala", host: "Arcadia", time: "4:00 PM onwards", coord: "Joe Joseph", phone: "95XXX X5479", pk: "fodqltlphu",
     reg: { url: "https://forms.gle/YiSkshcZfC7qDxxQ7", closes: "2026-12-03T18:00", who: "One team per category" },
-    info: [["Rules & Guidelines", "waterpolo-rules"]] },
+    info: [["Rules & Guidelines", "waterpolo-rules"], ["Fixtures", "waterpolo-fixtures"], ["Match Schedule", "waterpolo-schedule"]] },
 
   { date: "2026-12-12", name: "Group Music", categories: [OPEN()], tags: [T.open],
     participants: "One team from each association", venue: "Noel Fragranz, Thrikkakara", host: "Fragranz", coord: "Rosemary", phone: "96XXX X5133", pk: "ktzqgisiju",
     info: [["Rules & Guidelines", "groupmusic-rules"]] },
 
-  { date: "2026-12-19", name: "Antakshari", categories: [OPEN()], tags: [T.open],
-    participants: "One team from each association", venue: "Noel CloudWalk, Maradu", host: "Cloudwalk", coord: "Sreejith", phone: "70XXX X3456", pk: "audoltauat",
+  { date: "2026-12-19", name: "Antakshari", live: ["17:30","21:00"], categories: [OPEN()], tags: [T.open],
+    participants: "One team from each association", venue: "Noel CloudWalk, Maradu", host: "Cloudwalk", time: "5:30 PM onwards", coord: "Sreejith", phone: "70XXX X3456", pk: "audoltauat",
+    reg: { url: "https://forms.gle/MQs2VTZcCNRdJFze8", closes: "2026-12-19T00:00", who: "One team per association", note: "Please register early" },
     info: [["Rules & Guidelines", "antakshari-rules"]] },
 
   { date: "2026-12-23", name: "Noel Nite", categories: [OPEN()], hideCats: true, tags: [T.open], special: true, noGeneral: true,
@@ -1961,9 +2014,9 @@ function card(e, age, g, personal) {
     ${e.dress ? `<a class="dress-btn" href="#${e.dress}" data-open="${e.dress}"><span class="dress-dots"><i></i><i></i><i></i><i></i><i></i></span>Dress Code – Community Colours</a>` : ""}
     ${e.score ? `<a class="score-btn" href="${esc(e.score)}" target="_blank" rel="noopener">${istNow().date <= e.date ? '<span class="live-dot"></span>Live Scorecard' : '🏏 Full Scorecard'}<span class="sb-arrow">↗</span></a>` : ""}
     ${e.insta ? `<a class="insta-btn" href="${esc(e.insta)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>${esc(e.instaLabel || "Follow on Instagram")}<span class="sb-arrow">↗</span></a>` : ""}
-    ${e.reel ? `<a class="reel-btn" href="${esc(e.reel)}" target="_blank" rel="noopener">
+    ${[e.reel && [e.reel, "▶ Watch Highlights"], e.photos && [e.photos, "🏆 See the Winning Photographs"]].filter(Boolean).map(([u, l]) => `<a class="reel-btn" href="${esc(u)}" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.25" fill="#fff"/></svg>
-      <span>▶ Watch Highlights</span></a>` : ""}
+      <span>${l}</span></a>`).join("")}
   </article>`;
 }
 
@@ -2040,6 +2093,8 @@ const PT_COMMUNITIES = ["Noel Arcadia", "Noel Cloudwalk", "Noel Define", "Noel E
   const ico = n => ICONS[n] ? `<svg viewBox="0 0 48 48" stroke="#2d2d2d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]}</svg>` : "";
   const opts = (arr, first) => (first ? `<option value="">${first}</option>` : "") + arr.map(v => `<option>${esc(v)}</option>`).join("");
   let list = [], pick = "", mineCreds = null, editId = null;
+  /* Only events that are still to come (or on today) are offered */
+  const ptLive = () => PT_EVENTS.filter(n => { const e = evObj(n); return !e || e.date >= istNow().date; });
 
   async function api(body) {
     if (!PARTNER_API) throw new Error("The partner finder is being set up. Please check back soon.");
@@ -2073,11 +2128,11 @@ const PT_COMMUNITIES = ["Noel Arcadia", "Noel Cloudwalk", "Noel Define", "Noel E
   try { const m = localStorage.getItem("ptMine"); if (m) q("#ptfMine").value = m; } catch (_) {}
   function drawEvents() {
     const counts = {}; list.forEach(x => counts[x.event] = (counts[x.event] || 0) + 1);
-    q("#ptEvents").innerHTML = PT_EVENTS.map(n => `<button type="button" class="pt-ev${pick === n ? " on" : ""}" data-ev="${esc(n)}"><span class="pt-ico">${ico(n)}</span><b>${esc(short(n))}</b><small>${counts[n] ? counts[n] + " looking" : "none yet"}</small></button>`).join("");
+    q("#ptEvents").innerHTML = ptLive().map(n => `<button type="button" class="pt-ev${pick === n ? " on" : ""}" data-ev="${esc(n)}"><span class="pt-ico">${ico(n)}</span><b>${esc(short(n))}</b><small>${counts[n] ? counts[n] + " looking" : "none yet"}</small></button>`).join("");
   }
   function drawList() {
     const fc = q("#ptfCat").value, fa = q("#ptfAge").value, fl = q("#ptfLevel").value, fm = q("#ptfMine").value;
-    const rows = list.filter(x => (!pick || x.event === pick) && (!fc || x.category === fc) && (!fa || x.age === fa) && (!fl || x.level === fl) && (!fm || x.community !== fm));
+    const live = ptLive(), rows = list.filter(x => live.includes(x.event) && (!pick || x.event === pick) && (!fc || x.category === fc) && (!fa || x.age === fa) && (!fl || x.level === fl) && (!fm || x.community !== fm));
     if (!rows.length) { q("#ptList").innerHTML = `<p class="pt-empty">No one is listed here yet. Be the first – tap <b>I’m looking</b>.</p>`; return; }
     q("#ptList").innerHTML = rows.map(x => `<div class="pt-item">
       <div class="pt-top"><b>${esc(x.name)}</b><span class="pt-comm">${esc(x.community)}</span><span class="pt-lvl lvl-${esc(String(x.level).toLowerCase())}">${esc(x.level)}</span></div>
@@ -2119,7 +2174,7 @@ const PT_COMMUNITIES = ["Noel Arcadia", "Noel Cloudwalk", "Noel Define", "Noel E
 
   /* ----- add / edit ----- */
   const F = q("#ptForm"), el = n => F.elements[n];
-  el("event").innerHTML = opts(PT_EVENTS, "Choose…");
+  el("event").innerHTML = opts(ptLive(), "Choose…");
   el("community").innerHTML = opts(PT_COMMUNITIES, "Choose…");
   el("age").innerHTML = opts(PT_AGES, "Choose…");
   function syncCats() {
@@ -2285,8 +2340,8 @@ document.getElementById("socialLinks").innerHTML = SOCIAL.filter(([, , url]) => 
 
 /* Winners on a card (from RESULTS entries marked onCard) */
 function podiumList(r) {
-  const m = ["🥇", "🥈", "🥉"];
-  return `<ol>${r.podium.map((p, i) => `<li><span class="cr-m">${m[p[2] ?? Math.min(i, 2)]}</span><span><span class="cr-n">${esc(p[0])}</span>${p[1] ? ` <small>${esc(p[1])}</small>` : ""}</span></li>`).join("")}</ol>`;
+  const m = ["🥇", "🥈", "🥉", "🌟"];
+  return `<ol>${r.podium.map((p, i) => `<li><span class="cr-m">${m[p[2] ?? Math.min(i, 2)]}</span><span><span class="cr-n">${esc(p[0])}</span>${p[1] ? ` <small>${esc(p[1])}</small>` : ""}${p[3] ? `<em class="cr-note">${esc(p[3])}</em>` : ""}</span></li>`).join("")}</ol>`;
 }
 function cardResults(e) {
   const rs = RESULTS.filter(r => r.onCard && r.event === e.name && r.podium);
@@ -2357,7 +2412,242 @@ function regBlock(r) {
 /* ---------- Match fixtures (Carroms, 8 Ball Pool) ----------
    One data set drives both views: the bracket (Fixtures) and the time-ordered Match Schedule.
    rows: [match no, round, start, end, board/table, team A, team B, format] */
+/* Rummy table distribution search */
+(function(){const inp=document.getElementById("rtFind");if(!inp)return;const none=document.getElementById("rtNone");
+inp.addEventListener("input",()=>{const q=inp.value.trim().toLowerCase();let any=false;
+document.querySelectorAll("#rtGrid .rt-tbl").forEach(t=>{let hit=false;t.querySelectorAll("li").forEach(li=>{const m=q&&li.textContent.toLowerCase().includes(q);li.classList.toggle("hit",!!m);if(m)hit=true});
+const show=!q||hit||t.querySelector("h5").textContent.toLowerCase()===q;t.hidden=!show;if(show)any=true});none.hidden=any;});})();
 const FIXTURE_TABLES = {
+ "waterpolo": {
+  "date": "2026-12-06",
+  "note": "Sunday, 6 December 2026 · Noel Arcadia · first match 4:30 pm",
+  "label": "Pool",
+  "pick": true,
+  "cats": [
+   {
+    "cat": "Women – Open Category",
+    "teams": 5,
+    "byesLabel": "Byes to the semi-finals",
+    "byes": "Serenia, Ecoden, Frivy United (Fragranz & Ivy Creek)",
+    "rows": [
+     [
+      "M1",
+      "Quarter-final",
+      "5:15 pm",
+      "5:30 pm",
+      "Pool",
+      "Arcadia",
+      "Signature Green (Signature & Greenature)",
+      ""
+     ],
+     [
+      "M2",
+      "Semi-final",
+      "5:30 pm",
+      "5:45 pm",
+      "Pool",
+      "Ecoden",
+      "Frivy United (Fragranz & Ivy Creek)",
+      ""
+     ],
+     [
+      "M3",
+      "Semi-final",
+      "5:45 pm",
+      "6:00 pm",
+      "Pool",
+      "Serenia",
+      "Winner of M1",
+      ""
+     ],
+     [
+      "M4",
+      "Final",
+      "6:30 pm",
+      "6:45 pm",
+      "Pool",
+      "Winner of M3",
+      "Winner of M2",
+      ""
+     ]
+    ]
+   },
+   {
+    "cat": "Men – 30 & Below",
+    "teams": 7,
+    "byesLabel": "Bye to the semi-finals",
+    "byes": "Arcadia",
+    "rows": [
+     [
+      "M1",
+      "Quarter-final",
+      "4:30 pm",
+      "4:45 pm",
+      "Pool",
+      "Greenature",
+      "Fragranz",
+      ""
+     ],
+     [
+      "M2",
+      "Quarter-final",
+      "4:45 pm",
+      "5:00 pm",
+      "Pool",
+      "Tall Terrace",
+      "Ecoden",
+      ""
+     ],
+     [
+      "M3",
+      "Quarter-final",
+      "5:00 pm",
+      "5:15 pm",
+      "Pool",
+      "Ivy Creek",
+      "Serenia",
+      ""
+     ],
+     [
+      "M4",
+      "Semi-final",
+      "6:00 pm",
+      "6:15 pm",
+      "Pool",
+      "Arcadia",
+      "Winner of M1",
+      ""
+     ],
+     [
+      "M5",
+      "Semi-final",
+      "6:15 pm",
+      "6:30 pm",
+      "Pool",
+      "Winner of M2",
+      "Winner of M3",
+      ""
+     ],
+     [
+      "M6",
+      "Final",
+      "6:45 pm",
+      "7:00 pm",
+      "Pool",
+      "Winner of M4",
+      "Winner of M5",
+      ""
+     ]
+    ]
+   },
+   {
+    "cat": "Men – Above 30 to 50",
+    "teams": 7,
+    "byesLabel": "Bye to the semi-finals",
+    "byes": "Tall Terrace",
+    "rows": [
+     [
+      "M1",
+      "Quarter-final",
+      "7:15 pm",
+      "7:30 pm",
+      "Pool",
+      "Signature Green (Signature & Greenature)",
+      "Poetry",
+      ""
+     ],
+     [
+      "M2",
+      "Quarter-final",
+      "7:30 pm",
+      "7:45 pm",
+      "Pool",
+      "Serenia",
+      "Earth Song",
+      ""
+     ],
+     [
+      "M3",
+      "Quarter-final",
+      "7:45 pm",
+      "8:00 pm",
+      "Pool",
+      "Ecoden",
+      "Arcadia",
+      ""
+     ],
+     [
+      "M4",
+      "Semi-final",
+      "8:00 pm",
+      "8:15 pm",
+      "Pool",
+      "Tall Terrace",
+      "Winner of M1",
+      ""
+     ],
+     [
+      "M5",
+      "Semi-final",
+      "8:15 pm",
+      "8:30 pm",
+      "Pool",
+      "Winner of M2",
+      "Winner of M3",
+      ""
+     ],
+     [
+      "M6",
+      "Final",
+      "9:00 pm",
+      "9:15 pm",
+      "Pool",
+      "Winner of M4",
+      "Winner of M5",
+      ""
+     ]
+    ]
+   },
+   {
+    "cat": "Men – Above 50",
+    "teams": 4,
+    "byesLabel": "",
+    "byes": "",
+    "rows": [
+     [
+      "M1",
+      "Semi-final",
+      "8:30 pm",
+      "8:45 pm",
+      "Pool",
+      "Arcadia",
+      "Frivy United (Fragranz & Ivy Creek)",
+      ""
+     ],
+     [
+      "M2",
+      "Semi-final",
+      "8:45 pm",
+      "9:00 pm",
+      "Pool",
+      "Tall Terrace",
+      "Earth Song",
+      ""
+     ],
+     [
+      "M3",
+      "Final",
+      "9:15 pm",
+      "9:30 pm",
+      "Pool",
+      "Winner of M1",
+      "Winner of M2",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
  "tabletennis": {
  "date": "2026-11-21",
  "note": "Saturday, 21 November 2026 · Noel Earth Song · 3 tables · first match 2:30 pm",
@@ -4677,6 +4967,7 @@ const ALERTS = [
   { from: "2026-11-20T12:00", until: "2026-11-21T14:30", text: "Table Tennis (21 Nov) fixtures & schedule are out", sub: "First match 2:30 PM · Noel Earth Song", open: "tabletennis-fixtures" },
   { from: "2026-11-20T11:00", until: "2026-11-22T10:00", text: "Badminton (22 Nov) fixtures & schedule are out", sub: "First match 10:00 AM · Bright Sports Center", open: "badminton-schedule" },
   { from: "2026-11-18T15:30", until: "2026-11-23T21:00", text: "Solo Singing (28 Nov): register by Mon, 23 Nov, 9 PM", ev: "Solo Music" },
+  { from: "2026-12-14T10:00", until: "2026-12-19T00:00", text: "Antakshari (19 Dec) registration is open", ev: "Antakshari" },
   { from: "2026-11-17T17:00", until: "2026-12-05T23:59", text: "🤝 New: Find a hybrid partner", sub: "Table Tennis, Badminton, Quiz, Antakshari & more · tap here", action: "partner" },
   { from: "2026-11-16T09:30", until: "2026-11-17T09:30", text: "Children’s Day results are out 🏆", sub: "Winners are on the event cards", ev: "Painting" },
   { from: "2026-11-15T10:30", until: "2026-11-15T18:00", text: "Cricket is live – follow the scores", sub: "Tap for the live scorecard on the Cricket card", ev: "Cricket" },
