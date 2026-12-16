@@ -1829,8 +1829,8 @@ const EVENTS = [
     info: [["Rules & Guidelines", "antakshari-rules"]] },
 
   { date: "2026-12-23", name: "Noel Nite", categories: [OPEN()], hideCats: true, tags: [T.open], special: true, noGeneral: true,
-    note: "Live performances, Prize distribution, Dinner and more…",
-    participants: "", venue: "Chakolas Pavilion Convention Center", host: "", coord: "", phone: "",
+    note: "A Celebration of Noelites – an evening of unity, melody and festive spirit with the Noel family. 🎤 Live music by star playback singer Ranjini Jose, plus prize distribution, dinner and more.",
+    participants: "", venue: "Chakolas Pavilion, Kalamassery, Ernakulam", map: "https://maps.app.goo.gl/AexRH1vAAQ6L8R3Y7", host: "", coord: "", phone: "",
     time: "6:00 PM", dress: "noelnite-dresscode", info: [["Dress Code", "noelnite-dresscode"]] }
 ];
 
@@ -2004,7 +2004,7 @@ function card(e, age, g, personal) {
     <dl>
       ${e.participants ? `<dt>Entries</dt><dd>${esc(e.participants)}</dd>` : ""}
       ${e.note ? `<dd class="card-desc">${esc(e.note)}</dd>` : ""}
-      <dt>Venue</dt><dd>${esc(e.venue)}<br><a class="map" href="${esc(mapUrl(e.venue))}" target="_blank" rel="noopener">📍 Open in Google Maps</a></dd>
+      <dt>Venue</dt><dd>${esc(e.venue)}<br><a class="map" href="${esc(e.map || mapUrl(e.venue))}" target="_blank" rel="noopener">📍 Open in Google Maps</a></dd>
       ${e.regBy ? `<dt>Register by</dt><dd>${regByText(e.regBy)}</dd>` : ""}
       ${e.time ? `<dt>Time</dt><dd><strong>${esc(e.time)}</strong></dd>` : ""}
       ${e.report ? `<dt>Reporting</dt><dd><strong>${esc(e.report)}</strong></dd>` : ""}
