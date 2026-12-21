@@ -1461,6 +1461,21 @@
     <details class="acc" id="info-noelnite">
       <summary>Noel Nite</summary>
       <div class="acc-body">
+        <details class="acc" id="noelnite-guidelines">
+          <summary>Guidelines for Noel Nite 2026</summary>
+          <div class="acc-body rules">
+            <ul>
+              <li><strong>Registration:</strong> Registration starts at <strong>5:30 PM</strong>.</li>
+              <li><strong>Programme:</strong> The programme begins at <strong>6:00 PM</strong> with the prize distribution for group events. Winners should gather near the stage to receive their prizes. If a winner is absent, the association captain or a member should be near the stage to receive it.</li>
+              <li><strong>Who can attend:</strong> Noel Nite is only for Noel customers, residents, tenants and their immediate family members. Please do not bring other guests or friends.</li>
+              <li><strong>Photography &amp; website gallery:</strong> Photos taken during the event may be uploaded to the website gallery. Requests to remove photos after they are uploaded will not be accepted. By taking part in the event, you accept this.</li>
+              <li><strong>Gift coupons &amp; food bands:</strong> Collect your gift coupon and food bands for your family members at the registration counter.</li>
+              <li><strong>Family gift:</strong> One gift per family. Show your gift coupon at the gift counter to collect it.</li>
+              <li><strong>Parking:</strong> There is ample car parking at the venue. Please carpool where you can to avoid traffic and help parking run smoothly.</li>
+            </ul>
+            <p>Please follow these guidelines and help make Noel Nite 2026 a memorable celebration for everyone.</p>
+          </div>
+        </details>
         <details class="acc" id="noelnite-dresscode">
           <summary>Dress Code – Community Colours</summary>
           <div class="acc-body">
@@ -1656,10 +1671,10 @@ const RACKET_CATS = [
 
 /* RESULTS: past winners (used by the ticker and, when onCard is set, by the event card) */
 const RESULTS = [
-  { date: "2026-10-31", event: "Carroms (Doubles)", cat: "Carroms – Under 18",    gold: "Ecoden", silver: "Ecoden", bronze: "Serenia" },
-  { date: "2026-10-31", event: "Carroms (Doubles)", cat: "Carroms – 18 & Above",  gold: "Ecoden", silver: "Ecoden", bronze: "Serenia" },
-  { date: "2026-10-31", event: "8 Ball Pool",       cat: "8 Ball Pool – Open",    gold: "Ecoden (Anoop & Sabarish)", silver: "Ecoden (Mathew & Venu)", bronze: "Serenia (Chacko & Thomas)" },
-  { date: "2026-10-31", event: "8 Ball Pool",       cat: "8 Ball Pool – Women",   gold: "Tall Terrace (Nuzrth & Murna)", silver: "Arcadia (Leen & Renu)", bronze: "Ecoden (Sajitha & Alphonsa)" },
+  { date: "2026-10-31", event: "Carroms (Doubles)", cat: "Carroms – Under 18",    gold: "Ecoden", silver: "Ecoden", bronze: "Serenia", onCard: true, podium: [["Noel Ecoden", ""], ["Noel Ecoden", ""], ["Noel Serenia", ""]] },
+  { date: "2026-10-31", event: "Carroms (Doubles)", cat: "Carroms – 18 & Above",  gold: "Ecoden", silver: "Ecoden", bronze: "Serenia", onCard: true, podium: [["Noel Ecoden", ""], ["Noel Ecoden", ""], ["Noel Serenia", ""]] },
+  { date: "2026-10-31", event: "8 Ball Pool",       cat: "8 Ball Pool – Open",    gold: "Ecoden (Anoop & Sabarish)", silver: "Ecoden (Mathew & Venu)", bronze: "Serenia (Chacko & Thomas)", onCard: true, podium: [["Anoop & Sabarish", "Noel Ecoden"], ["Mathew & Venu", "Noel Ecoden"], ["Chacko & Thomas", "Noel Serenia"]] },
+  { date: "2026-10-31", event: "8 Ball Pool",       cat: "8 Ball Pool – Women",   gold: "Tall Terrace (Nuzrth & Murna)", silver: "Arcadia (Leen & Renu)", bronze: "Ecoden (Sajitha & Alphonsa)", onCard: true, podium: [["Nuzrth & Murna", "Noel Tall Terrace"], ["Leen & Renu", "Noel Arcadia"], ["Sajitha & Alphonsa", "Noel Ecoden"]] },
   /* onCard: also shown on the event card. podium: [name, association] for gold, silver, bronze */
   { date: "2026-11-07", event: "Chess", cat: "18 & Below", onCard: true, gold: "Aditya Suhas Nair (Ecotat)", silver: "Aravind Pradeepkumar Nair (Ivy Creek)", bronze: "Joseph Tom (Tall Terrace)",
     podium: [["Aditya Suhas Nair", "Noel Ecotat"], ["Aravind Pradeepkumar Nair", "Noel Ivy Creek"], ["Joseph Tom", "Noel Tall Terrace"]] },
@@ -1831,7 +1846,7 @@ const EVENTS = [
   { date: "2026-12-23", name: "Noel Nite", categories: [OPEN()], hideCats: true, tags: [T.open], special: true, noGeneral: true,
     note: "A Celebration of Noelites – an evening of unity, melody and festive spirit with the Noel family. 🎤 Live music by star playback singer Ranjini Jose, plus prize distribution, dinner and more.",
     participants: "", venue: "Chakolas Pavilion, Kalamassery, Ernakulam", map: "https://maps.app.goo.gl/AexRH1vAAQ6L8R3Y7", host: "", coord: "", phone: "",
-    time: "6:00 PM", dress: "noelnite-dresscode", info: [["Dress Code", "noelnite-dresscode"]] }
+    time: "6:00 PM", report: "Registration from 5:30 PM", dress: "noelnite-dresscode", info: [["Guidelines", "noelnite-guidelines"], ["Dress Code", "noelnite-dresscode"]] }
 ];
 
 /* Google Maps link for each venue. Leave "" to use a Google Maps search for the venue name,
